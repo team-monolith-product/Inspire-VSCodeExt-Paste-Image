@@ -169,7 +169,7 @@
     "glob": "^7.2.0",
     "mocha": "^9.2.2",
     "typescript": "^4.5.5",
-    "vite": "^3.1.8"
+    "vite": "^6.4.2"
   },
   "dependencies": {
     "is-wsl": "^3.1.0",
